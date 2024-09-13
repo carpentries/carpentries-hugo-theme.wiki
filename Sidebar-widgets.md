@@ -1,5 +1,3 @@
-# Sidebar widgets
-
 The theme includes several widgets that can be included in page sidebars. Some are included on all pages.  Others can be called in the page's frontmatter.  
 
 Included on all pages:
