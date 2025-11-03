@@ -11,7 +11,7 @@ This theme includes several page layouts and many other layouts for shortcodes, 
 
 Workshop lists are displayed as a list of cards, with an optional feature to search/filter the list. See the [list of upcoming workshops](https://carpentries.org/workshops/upcoming-workshops/) as an example.
 
-The workshops feed is retrieved via the GetFeed.html function.  The feed url is defined in each indivdiual page's yaml frontmatter.  
+The workshops feed is retrieved via the GetFeed.html function.  The feed url is defined in each individual page's yaml frontmatter as `data_source`.  
 The raw feed is parsed via the ParseWorkshop.html function into a list of entries.
 The GetWorkshops.html function retrieves and parses the source list of workshops into a list using the above functions.
 
