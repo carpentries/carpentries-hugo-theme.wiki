@@ -6,6 +6,13 @@ This theme includes several page layouts and many other layouts for shortcodes, 
 * no-sidebar: similar to single, but does not include the sidebar
 * [workshops](#workshops-layout): used to display the workshops feed with a card for each workshop and a filter tool in the sidebar.  By default, the filter includes options to filter by country, delivery (online or in-person), curriculum, and lesson program. The lesson program filter option can be hidden by adding the lesson program to the page's frontmatter: `lesson_program: 'SWC'`.  This will hide the redundant lesson program filter when the workshops list is on a lesson program's website.
 * lessons:  used to display the lessons feed with a card for each workshop and a filter tool in the sidebar.
+* front page layouts: block layout templates as defined in [/layouts/partials/blocks/templates](https://github.com/carpentries/carpentries-hugo-theme/tree/main/layouts/partials/blocks/templates)
+    * select-cta: creates drop down with "Call to Action" links
+    * hero: sets main image with text overlay as title and text color
+    * stats: circles that highlight stats retrieved from a specified json feed.  Stats can not be nested or calculated.
+    * 2-col-image-text: creates two column grid with image and text
+    * logo-grid: creates grid of logos with title and copy
+    * quote-slider: creates carousel slider of testimonials with quote, person name, person info, person image
 
 ### Workshops layout
 
