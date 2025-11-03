@@ -11,7 +11,30 @@ This theme includes several page layouts and many other layouts for shortcodes, 
 
 Workshop lists are displayed as a list of cards, with an optional feature to search/filter the list. See the [list of upcoming workshops](https://carpentries.org/workshops/upcoming-workshops/) as an example.
 
-The workshops feed is retrieved via the GetFeed.html function.  
+The workshops feed is retrieved via the GetFeed.html function.  The feed url is defined in each indivdiual page's yaml frontmatter.  
+The raw feed is parsed via the ParseWorkshop.html function into a list of entries.
+The GetWorkshops.html function retrieves and parses the source list of workshops into a list using the above functions.
+
+The [workshops](https://github.com/carpentries/carpentries-hugo-theme/blob/main/layouts/_default/workshops.html) layout uses the list `$entries` as returned by `Getworkshops.html` to build a card for each workshop.  The `card` layout is defined in [workshop/card.html](https://github.com/carpentries/carpentries-hugo-theme/blob/main/layouts/partials/workshop/card.html).
+
+Example of yaml frontmatter for workshops page:
+
+```
+---
+title: Carpentries Hosted Workshops
+layout: workshops
+data_source: https://feeds.carpentries.org/all_upcoming_workshops.json
+hideToc: true # Optional, available to all pages in theme.  False by default. 
+aliases: # Optional, available to all pages in theme 
+- /carpentries_hosted_workshops/
+host: The Carpentries Workshops # Optional, Restricts returned results to only the specified host
+hide_sidebar_search: true # Optional, hides sidebar search.  Useful when host is identified as it may not be useful when results are limited anyways
+---
+```
+
+
+
+
 
 
 
