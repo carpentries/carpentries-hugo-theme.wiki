@@ -6,3 +6,4 @@ This theme is used for the new Carpentries website and its three lesson programs
 * [Content blocks](https://github.com/carpentries/carpentries-hugo-theme/wiki/Content-blocks)
 * [Layouts](https://github.com/carpentries/carpentries-hugo-theme/wiki/Layouts)
 * [Pages](https://github.com/carpentries/carpentries-hugo-theme/wiki/Pages)
+* [Functions](https://github.com/carpentries/carpentries-hugo-theme/wiki/Functions)
