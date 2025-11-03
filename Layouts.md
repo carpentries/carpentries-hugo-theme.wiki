@@ -9,13 +9,12 @@ This theme includes several page layouts and many other layouts for shortcodes, 
 
 ### Workshops layout
 
-Workshop lists are displayed as a list of cards, with an optional feature to search/filter the list. See the [list of upcoming workshops](https://carpentries.org/workshops/upcoming-workshops/) as an example.
+Workshop lists are displayed as a list of cards, with an optional feature to search/filter the list. See the [list of upcoming workshops](https://carpentries.org/workshops/upcoming-workshops/) as an example.  The layout comes from a series of steps: 
 
-The workshops feed is retrieved via the GetFeed.html function.  The feed url is defined in each individual page's yaml frontmatter as `data_source`.  
-The raw feed is parsed via the ParseWorkshop.html function into a list of entries.
-The GetWorkshops.html function retrieves and parses the source list of workshops into a list using the above functions.
-
-The [workshops](https://github.com/carpentries/carpentries-hugo-theme/blob/main/layouts/_default/workshops.html) layout uses the list `$entries` as returned by `Getworkshops.html` to build a card for each workshop.  The `card` layout is defined in [workshop/card.html](https://github.com/carpentries/carpentries-hugo-theme/blob/main/layouts/partials/workshop/card.html).
+1. The workshops feed is retrieved via the GetFeed.html function.  The feed url is defined in each individual page's yaml frontmatter as `data_source`.  
+2. The raw feed is parsed via the ParseWorkshop.html function into a list of entries.
+3. The GetWorkshops.html function retrieves and parses the source list of workshops into a list using the above functions.
+4. The [workshops](https://github.com/carpentries/carpentries-hugo-theme/blob/main/layouts/_default/workshops.html) layout uses the list `$entries` as returned by `Getworkshops.html` to build a card for each workshop.  The `card` layout is defined in [workshop/card.html](https://github.com/carpentries/carpentries-hugo-theme/blob/main/layouts/partials/workshop/card.html).
 
 Example of yaml frontmatter for workshops page:
 
