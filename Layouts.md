@@ -14,6 +14,13 @@ This theme includes several page layouts and many other layouts for shortcodes, 
     * logo-grid: creates grid of logos with title and copy
     * quote-slider: creates carousel slider of testimonials with quote, person name, person info, person image
 
+* footer layouts: A set of layouts as defined in [/layouts/partials](https://github.com/carpentries/carpentries-hugo-theme/tree/main/layouts/partials) is used to build the page footer. Site definitions are provided in the site's `menus.yaml` file.  The footer appears at the bottom of every page.
+    * footer: Layout that holds footer-branding, footer-menu, and footer-legal-social 
+    * footer-branding: Layout for the site's logo and overview text 
+    * footer-menu: Layout for series of menus across the footer of the page
+    * footer-submenu: Layout for each menu in footer-menu
+    * footer-legal-social: Layout for footer section containing privacy policy, license, and social media links
+
 ### Workshops layout
 
 Workshop lists are displayed as a list of cards, with an optional feature to search/filter the list. See the [list of upcoming workshops](https://carpentries.org/workshops/upcoming-workshops/) as an example.  The layout comes from a series of steps: 
